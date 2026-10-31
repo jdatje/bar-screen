@@ -137,8 +137,9 @@ there. The Wexer runs that repo; nothing BotC-specific lives in app/ any more.**
   Storyteller on a phone: 🔑 "I'm the storyteller" + admin code.
 
 ## For the next update (from Jeroen, not built yet)
-- Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: Wi-Fi /
-  internet OK, no internet, or no network (Wi-Fi seemed to drop on 31 Oct 2026). Ideas: the app checks the
-  supervisor API (device network) + a quick internet check every ~15 s; the kiosk also notices a lost socket.
+- Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: connected
+  (cable/LAN or Wi-Fi — show which), no internet, or no network (Wi-Fi seemed to drop on 31 Oct 2026; since then
+  the bar PC is also on a LAN cable, so both can be present). Ideas: the app checks the supervisor API / NetworkManager
+  (which interface is up: ethernet vs wifi) + a quick internet check every ~15 s; the kiosk also notices a lost socket.
 - Phones: someone who already joined with their name gets a way into the admin panel from
   the phone page (e.g. a "Beheer" link/button that opens /admin; still behind the code).
