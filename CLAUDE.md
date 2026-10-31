@@ -38,6 +38,9 @@ Current total: 10 (all in `app/public/js/eggs.js` + `fx.js`):
   serves the EmulatorJS player page; EmulatorJS loads from cdn.emulatorjs.org (pinned 4.2.3).
 - The app proxies `/games/*` (GET) for the screen and `/api/admin/games` (PUT/DELETE, code).
 - Browser runs with ENABLE_GPU=1 for N64 speed and UDEV=1 for (hot-plugged) controllers.
+- Controllers 2–4 (games/server.js player page): EmulatorJS 4.2.3 maps controller buttons for player 1 only, so the
+  page copies player 1's buttons to players 2–4 at game start (also over saved per-game settings), and hands
+  EmulatorJS a gap-free gamepad list (Chrome keeps a pad's number after unplugging; EJS looks pads up by position).
   Only the user's own game files; no downloads.
 - Sound: everything plays through the USB card. spotify/start.sh writes an ALSA dmix config to
   the shared `audio-config` volume; the browser image (browser/) links it as /etc/asound.conf.

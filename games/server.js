@@ -86,8 +86,43 @@ function playerPage(game, vol = 25) {
   EJS_color = '#F2A900';
   EJS_backgroundColor = '#000';
   EJS_volume = ${Math.max(0, Math.min(100, Number(vol) || 0)) / 100};
+  // Controllers 2–4: EmulatorJS 4.2.3 only maps controller buttons for player 1 by default
+  // (players 2–4 have no mapping, so their controller does nothing). Give them the same
+  // buttons as player 1, also when a game's saved settings have them empty.
+  function fillPlayers(ctl) {
+    if (!ctl || !ctl[0]) return;
+    for (let p = 1; p < 4; p++) {
+      const cur = (ctl[p] ||= {});
+      if (Object.values(cur).some((v) => v && v.value2)) continue;
+      for (const [k, v] of Object.entries(ctl[0])) if (v && v.value2) cur[k] = { value: '', value2: v.value2 };
+    }
+  }
+  // Chrome keeps a controller's number after it's unplugged, so two pads can be number 1 and 2
+  // (or 0 and 2); EmulatorJS looks them up by position and then misses one. Hand it a gap-free list.
+  if (navigator.getGamepads) {
+    const real = navigator.getGamepads.bind(navigator);
+    const views = new WeakMap();
+    navigator.getGamepads = () =>
+      [...real()].filter(Boolean).map((gp, i) => {
+        let v = views.get(gp);
+        if (!v || v.i !== i) {
+          v = { i, proxy: new Proxy(gp, { get: (t, k) => (k === 'index' ? i : typeof t[k] === 'function' ? t[k].bind(t) : t[k]) }) };
+          views.set(gp, v);
+        }
+        return v.proxy;
+      });
+  }
   // tell the touchscreen when the game runs (it pauses the music)
-  EJS_onGameStart = () => parent.postMessage({ type: 'wexer:game-started' }, '*');
+  EJS_onGameStart = () => {
+    try {
+      fillPlayers(window.EJS_emulator?.defaultControllers);
+      fillPlayers(window.EJS_emulator?.controls);
+      window.EJS_emulator?.checkGamepadInputs?.();
+    } catch (err) {
+      console.warn('controller setup', err);
+    }
+    parent.postMessage({ type: 'wexer:game-started' }, '*');
+  };
   // volume from the touchscreen's slider
   window.addEventListener('message', (e) => {
     if (e.origin !== location.origin || e.data?.type !== 'wexer:volume') return;
