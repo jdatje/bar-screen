@@ -149,6 +149,7 @@ there. The Wexer runs that repo; nothing BotC-specific lives in app/ any more.**
   vs the previous song, name the title (after the clip); intro variants: chorus round (start in the middle),
   speed round (3 s clips). Sets: per decade (70s–20s), Nederlandstalig, party/après-ski/carnaval, one-hit wonders,
   film & TV, Eurovision, themed per look (Halloween, Oktoberfest, Oud & Nieuw, Tiki/zomer, Kinderfeest).
+  Jeroen chose ALL of these question types, intro variants and sets (31 Oct 2026); build only when he says.
 - Drankrad (bottle wheel): after tapping to spin, the wheel runs off the screen — it must stay fully on screen
   (size it to the available height; check with many bottles and long names).
 - Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: connected
