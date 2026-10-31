@@ -137,6 +137,8 @@ there. The Wexer runs that repo; nothing BotC-specific lives in app/ any more.**
   Storyteller on a phone: 🔑 "I'm the storyteller" + admin code.
 
 ## For the next update (from Jeroen, not built yet)
+- Drankrad (bottle wheel): after tapping to spin, the wheel runs off the screen — it must stay fully on screen
+  (size it to the available height; check with many bottles and long names).
 - Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: connected
   (cable/LAN or Wi-Fi — show which), no internet, or no network (Wi-Fi seemed to drop on 31 Oct 2026; since then
   the bar PC is also on a LAN cable, so both can be present). Ideas: the app checks the supervisor API / NetworkManager
