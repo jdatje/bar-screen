@@ -4,6 +4,7 @@ import express from 'express';
 import compression from 'compression';
 import http from 'node:http';
 import crypto from 'node:crypto';
+import os from 'node:os';
 import { Server } from 'socket.io';
 import QRCode from 'qrcode';
 import * as spotify from './lib/spotify.js';
@@ -201,22 +202,36 @@ async function makeWifiQr() {
 }
 makeWifiQr();
 
-// Phones join over the bar's own Wi-Fi only: the QR code points at the
-// PC's address on the local network (not the public internet address).
+// Phones join over the bar's own network: the QR code points at the PC's
+// address on the local network (cable preferred over Wi-Fi). The app runs with
+// the host's network, so it sees the PC's own interfaces.
+let lastLanIp = null;
+function lanIp() {
+  const nets = os.networkInterfaces();
+  const skip = /^(lo|docker|balena|resin|supervisor|br-|veth|tun|tailscale)/;
+  const v4 = (name) => (nets[name] || []).find((a) => a.family === 'IPv4' && !a.internal)?.address;
+  const names = Object.keys(nets).filter((n) => !skip.test(n) && v4(n));
+  // cable (eth0, enp3s0, eno1) before Wi-Fi (wlan0, wlp2s0)
+  names.sort((x, y) => (/^e/.test(y) ? 1 : 0) - (/^e/.test(x) ? 1 : 0));
+  return names.length ? v4(names[0]) : null;
+}
 async function resolveJoinUrl() {
   let base = process.env.LAN_URL || null;
-  // On balena: ask the supervisor for the device's LAN address
-  if (!base && process.env.BALENA_SUPERVISOR_ADDRESS && process.env.BALENA_SUPERVISOR_API_KEY) {
-    try {
-      const res = await fetch(
-        `${process.env.BALENA_SUPERVISOR_ADDRESS}/v1/device?apikey=${process.env.BALENA_SUPERVISOR_API_KEY}`
-      );
-      const dev = await res.json();
-      const ip = String(dev.ip_address || '').split(' ').find((a) => /^\d+\.\d+\.\d+\.\d+$/.test(a));
-      if (ip) base = `http://${ip}`;
-    } catch (err) {
-      console.warn('Could not read device IP from supervisor:', err.message);
+  if (!base) {
+    let ip = lanIp();
+    // fallback: ask the balena supervisor
+    if (!ip && process.env.BALENA_SUPERVISOR_ADDRESS && process.env.BALENA_SUPERVISOR_API_KEY) {
+      try {
+        const res = await fetch(`${process.env.BALENA_SUPERVISOR_ADDRESS}/v1/device?apikey=${process.env.BALENA_SUPERVISOR_API_KEY}`, { signal: AbortSignal.timeout(4000) });
+        const dev = await res.json();
+        ip = String(dev.ip_address || '').split(' ').find((a) => /^\d+\.\d+\.\d+\.\d+$/.test(a)) || null;
+      } catch (err) {
+        console.warn('Could not read device IP from supervisor:', err.message);
+      }
     }
+    // network briefly gone (e.g. at boot or a Wi-Fi drop): keep the last good address, never localhost
+    if (ip) lastLanIp = ip;
+    if (lastLanIp) base = `http://${lastLanIp}`;
   }
   base = (base || `http://localhost:${PORT}`).replace(/\/$/, '');
   try {
@@ -960,6 +975,12 @@ bank.startTranslator();
 server.listen(PORT, () => {
   console.log(`Wexer 2.0 listening on :${PORT}`);
   resolveJoinUrl().catch(() => {});
+  // the address can change (cable plugged in, Wi-Fi back): check and update the screen's QR
+  setInterval(async () => {
+    const before = room.joinUrl;
+    await resolveJoinUrl().catch(() => {});
+    if (room.joinUrl !== before) io.to('screen').emit('state', screenState());
+  }, 20000);
 });
 // second port only for the Spotify login (see AUTH_PORT above)
 if (AUTH_PORT !== PORT) {
