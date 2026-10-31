@@ -405,6 +405,8 @@ const EN = {
   'Log in met je Boardpass-account en vul de spelcode in →': 'Sign in with your Boardpass account and enter the game code →',
   'Website: botc.maisonbaron.nl in het scherm, iedereen logt in met een Boardpass-account en vult de spelcode in. Eigen kopie: draait op de bar zelf, zonder accounts; telefoons doen meteen mee.': 'Website: botc.maisonbaron.nl on the screen; everyone signs in with a Boardpass account and enters the game code. Own copy: runs on the bar itself, no accounts; phones are in at once.',
   'Website': 'Website',
+  'Snelheidspunten · sneller antwoorden = meer punten': 'Speed points · faster answers score more',
+  'Uit · elk goed antwoord telt even zwaar': 'Off · every right answer counts the same',
   'Eigen kopie': 'Own copy',
   'Er loopt een spel': 'A game is running',
   'Het spel loopt': 'The game is on',

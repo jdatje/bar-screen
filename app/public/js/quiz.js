@@ -120,6 +120,10 @@ function renderSetup() {
       </div>`
     )
     .join('')}</div>`;
+  // speed points: answering fast scores more (500–1000), or every right answer scores the same (1000)
+  html += `<div class="opt"><span class="mono muted">Snelheidspunten · sneller antwoorden = meer punten</span><div class="chips">
+    ${chip('Aan', 'data-speed="1"', s.speed !== false)}${chip('Uit · elk goed antwoord telt even zwaar', 'data-speed="0"', s.speed === false)}
+  </div></div>`;
   $('setup-options').innerHTML = html;
 }
 
@@ -150,6 +154,7 @@ function onOptionClick(e) {
   if (d.source) s.source = d.source;
   if (d.mset) s.set = d.mset;
   if (d.lang) s.lang = d.lang;
+  if (d.speed) s.speed = d.speed === '1';
   if (d.step) {
     const cfg = STEPPERS[d.step];
     s[d.step] = Math.max(cfg.min, Math.min(cfg.max, Number(s[d.step]) + cfg.step * Number(d.dir)));
@@ -164,7 +169,7 @@ export function renderPlayers() {
   const list = (ctx?.state.players || []).filter((p) => p.quiz === type && (p.online || p.manual));
   el.innerHTML = list.length
     ? list.map((p) => `<span class="pchip ${p.online ? '' : 'off'}">${esc(p.name)}${p.online ? '' : ' <small>📵</small>'}<button class="pchip-x" data-remove-player="${esc(p.id)}" aria-label="${esc(p.name)} eruit halen">×</button></span>`).join('')
-    : '<span class="muted">Nog niemand — scan de code en tik op Quiz</span>';
+    : `<span class="muted">Nog niemand — scan de code en tik op ${esc(TYPE_NAMES[type] || 'de quiz')}</span>`;
 }
 
 async function onPlayerChips(e) {

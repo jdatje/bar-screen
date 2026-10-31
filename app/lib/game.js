@@ -158,7 +158,9 @@ export class Game {
     const limit = this.settings.seconds * 1000;
     for (const [id, a] of this.answers[this.index]) {
       a.correct = a.choice === q.answer;
-      a.points = a.correct ? Math.round((500 + 500 * Math.max(0, 1 - a.ms / limit)) / 10) * 10 : 0;
+      // speed points (setting): 500–1000 by how fast; off: every right answer scores 1000
+      const speed = this.settings.speed === false ? 1 : Math.max(0, 1 - a.ms / limit);
+      a.points = a.correct ? Math.round((500 + 500 * speed) / 10) * 10 : 0;
     }
     if (q.audio) spotify.command('pause').catch(() => {});
 
