@@ -285,7 +285,8 @@ function renderGame() {
     el.innerHTML = `<span class="mono accent">Verbonden · ${playerCount} ${playerCount === 1 ? 'speler' : 'spelers'} in de kamer</span>
       <h1 class="display p-title">Hoi ${esc(store.get('name') || '')}</h1>
       <p class="big-text" style="margin:0;color:var(--text-2)">Kies waar je aan meedoet.</p>
-      <div class="p-games">${QUIZZES.map(quizCard).join('')}${botcCard()}${qwixxCard()}</div>${newYearCard()}`;
+      <div class="p-games">${QUIZZES.map(quizCard).join('')}${botcCard()}${qwixxCard()}</div>${newYearCard()}
+      <a class="mono muted p-admin-link" href="/admin">🔒 Beheer</a>`;
     return;
   }
   const head = `<span class="mono accent">${esc(g.typeLabel)} · ronde ${g.round} van ${g.rounds}</span>`;

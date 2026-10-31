@@ -576,7 +576,12 @@ body.phone-body { overflow: auto; user-select: auto; -webkit-user-select: auto; 
 body.picking { overflow: hidden; }
 
 .wheel-mode { justify-content: center; }
-.bottle-win { font-size: clamp(48px, 9vw, 120px); line-height: 1; margin: 8px 0 0; }
+.bottle-result { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; max-width: 100%; }
+.bottle-win { font-size: clamp(44px, 8vw, 110px); line-height: 1.05; margin: 0; max-width: 100%; overflow-wrap: anywhere; }
+.bottle-win.mid { font-size: clamp(36px, 6vw, 80px); }
+.bottle-win.long { font-size: clamp(28px, 4.2vw, 56px); }
+/* the wheel always fits in the side panel, whatever the screen height */
+.ck-side .wheel-wrap { max-width: min(260px, 34vh, 100%); flex: none; }
 
 /* ---------- Music search (screen) ---------- */
 .music-open svg { width: 26px; height: 26px; }
@@ -844,3 +849,14 @@ body.has-ticker .screen { padding-bottom: 52px; }
 .p-game .display { font-size: 26px; }
 .p-game.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
 .p-game .btn { align-self: flex-start; margin-top: 4px; }
+
+/* connection icon in the top bar: cable / Wi-Fi, no internet, no network */
+.net-icon { width: 44px; height: 44px; border: 0; background: transparent; color: var(--text-2); display: flex; align-items: center; justify-content: center; position: relative; padding: 0; }
+.net-icon svg { width: 28px; height: 28px; }
+.net-icon[data-state="nointernet"] { color: var(--accent); }
+.net-icon[data-state="offline"] { color: #e5484d; }
+.net-icon .net-x { position: absolute; right: 2px; bottom: 4px; width: 16px; height: 16px; border-radius: 50%; background: #e5484d; color: #fff; font: 700 11px/16px var(--font-body); text-align: center; }
+.net-icon[data-state="nointernet"] .net-x { background: var(--accent); color: var(--on-accent); }
+
+/* phone: the admin page (still behind the code) */
+.p-admin-link { display: block; text-align: center; text-decoration: none; padding: 18px 12px 8px; }

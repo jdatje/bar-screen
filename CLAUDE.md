@@ -139,22 +139,21 @@ there. The Wexer runs that repo; nothing BotC-specific lives in app/ any more.**
 - local, phones: Spel tab tile "Clocktower" links to `<LAN-IP>:8090/?code=WEXER&name=<Wexer name>`: in the game at once.
   Storyteller on a phone: 🔑 "I'm the storyteller" + admin code.
 
+## Music quizzes (Popquiz, Intro raden)
+- Songs: `data-seed/hits.json` (~470; `nl` = Dutch artist, `tags`: nltalig, party, onehit, film, eurovision, halloween,
+  oktoberfest, newyear, summer, kids). `tools/add_hits.py` added the second batch. Sets in `lib/musicpool.js` MUSIC_SETS
+  (`filter`; themed ones have `look` = party id or look group, e.g. kids → kinderfeest): hits, nlhits, nltalig,
+  d1960–d2020, party, onehit, film, eurovision, halloween/oktoberfest/newyear/summer/kids (look-only), spotify.
+- Popquiz types (`lib/questions.js`): year, decade, artist, title, featured (Spotify artists list), first, earlier
+  (2 options), oddone, lyric + finish (LRCLIB lyrics fetched when the quiz is made). A type that doesn't fit a song
+  falls through to the next. Intro raden `introMode`: intro / chorus (hook) / speed (3 s clip via `q.clip`).
+- Speed points switch per quiz type (`speed`; off = every right answer 1000).
+
+## Network
+- Join QR: the PC's own LAN address from os.networkInterfaces (cable before Wi-Fi), rechecked every 20 s, never localhost.
+- Connection icon in the top bar (`#net`): cable or Wi-Fi icon; "!" = no internet, red × = no network or the screen lost
+  the app. Server `checkNet` every 15 s (interfaces + HEAD to gstatic/1.1.1.1/Spotify), event `net`.
+- Phones: "🔒 Beheer" link at the bottom of the Spel tab → /admin (code).
+
 ## For the next update (from Jeroen, not built yet)
-- More questions for the Popquiz and Intro raden (Jeroen, 31 Oct 2026). These quizzes are built from songs:
-  the hits list `data-seed/hits.json` (239 songs, `nl` flag for Hollandse hits) + Spotify playlists. Plan:
-  enlarge hits.json a lot (more decades/genres, more Dutch hits), maybe new music sets per decade or themed
-  per look (like the themed pubquiz sets), and new question types (Jeroen: "more question types will be great",
-  also wants more sets). Proposed to him (31 Oct): popquiz types: lyric line → which song (LRCLIB), finish the lyric,
-  which decade, who sings along (featured artist), odd one out (3 songs by one artist + 1 not), higher/lower year
-  vs the previous song, name the title (after the clip); intro variants: chorus round (start in the middle),
-  speed round (3 s clips). Sets: per decade (70s–20s), Nederlandstalig, party/après-ski/carnaval, one-hit wonders,
-  film & TV, Eurovision, themed per look (Halloween, Oktoberfest, Oud & Nieuw, Tiki/zomer, Kinderfeest).
-  Jeroen chose ALL of these question types, intro variants and sets (31 Oct 2026); build only when he says.
-- Drankrad (bottle wheel): after tapping to spin, the wheel runs off the screen — it must stay fully on screen
-  (size it to the available height; check with many bottles and long names).
-- Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: connected
-  (cable/LAN or Wi-Fi — show which), no internet, or no network (Wi-Fi seemed to drop on 31 Oct 2026; since then
-  the bar PC is also on a LAN cable, so both can be present). Ideas: the app checks the supervisor API / NetworkManager
-  (which interface is up: ethernet vs wifi) + a quick internet check every ~15 s; the kiosk also notices a lost socket.
-- Phones: someone who already joined with their name gets a way into the admin panel from
-  the phone page (e.g. a "Beheer" link/button that opens /admin; still behind the code).
+- (nothing open)

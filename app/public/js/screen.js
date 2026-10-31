@@ -111,6 +111,34 @@ window.addEventListener('message', (e) => {
 socket.on('botc:started', openBotc);
 socket.on('botc:status', (b) => (state.botc = b));
 
+// ---------- Connection icon ----------
+const NET_ICONS = {
+  cable: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 17h.01M11 17h.01M15 17h2"/><path d="M12 14V4M9 7l3-3 3 3"/></svg>',
+  wifi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M2.5 9a14 14 0 0 1 19 0"/><path d="M5.5 12.5a9.5 9.5 0 0 1 13 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.2" r="1.1" fill="currentColor"/></svg>',
+};
+let socketUp = true;
+function renderNet(n = state.net) {
+  const el = $('net');
+  if (!el) return;
+  state.net = n;
+  const kind = n?.cable ? 'cable' : n?.wifi ? 'wifi' : null;
+  const st = !socketUp || !kind ? 'offline' : n.internet ? 'ok' : 'nointernet';
+  el.dataset.state = st;
+  const via = n?.cable && n?.wifi ? 'kabel en wifi' : n?.cable ? 'kabel' : 'wifi';
+  el.title = st === 'ok' ? `Verbonden via ${via}` : st === 'nointernet' ? `Verbonden via ${via}, maar geen internet` : 'Geen netwerk';
+  el.innerHTML = (NET_ICONS[kind || 'wifi']) + (st === 'ok' ? '' : `<span class="net-x">${st === 'nointernet' ? '!' : '×'}</span>`);
+}
+$('net')?.addEventListener('click', () => toast($('net').title || 'Verbinding'));
+socket.on('net', renderNet);
+socket.on('disconnect', () => {
+  socketUp = false;
+  renderNet();
+});
+socket.on('connect', () => {
+  socketUp = true;
+  renderNet();
+});
+
 // ---------- Clock ----------
 // The bar PC runs on UTC; always show Amsterdam time (incl. summer/winter time)
 const TIME_ZONE = 'Europe/Amsterdam';
@@ -450,6 +478,7 @@ socket.on('state', (s) => {
   if (loadedBuild && s.build && s.build !== loadedBuild) return location.reload();
   loadedBuild = s.build;
   Object.assign(state, { settings: s.settings, themes: s.themes, botc: s.botc });
+  renderNet(s.net);
   renderThemes();
   renderRoom(s.room);
   renderPlayers(s.players);

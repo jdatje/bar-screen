@@ -130,7 +130,7 @@ export class Game {
     const startMs = q.audio === 'hook' ? await getHook(q.track) : 0;
     await spotify.playTrack(q.track.uri, startMs);
     clearTimeout(this.clipTimer);
-    this.clipTimer = setTimeout(() => spotify.command('pause').catch(() => {}), this.settings.clip * 1000);
+    this.clipTimer = setTimeout(() => spotify.command('pause').catch(() => {}), (q.clip || this.settings.clip) * 1000);
   }
 
   answer(playerId, choice) {

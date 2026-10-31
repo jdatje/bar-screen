@@ -222,12 +222,12 @@ function spinDone() {
 
 // the bottle wheel's result: one big name, no recipe
 function showBottle(b) {
+  // name and buttons stacked, the name sized to fit: a long bottle name never pushes anything off the screen
+  const size = b.name.length > 24 ? 'long' : b.name.length > 14 ? 'mid' : '';
   $('recipe-body').innerHTML = `
-    <div class="sheet-head">
-      <div>
-        <span class="mono accent">Het drankrad heeft gesproken</span>
-        <h2 class="display bottle-win" id="recipe-title">${esc(b.name)}</h2>
-      </div>
+    <div class="bottle-result">
+      <span class="mono accent">Het drankrad heeft gesproken</span>
+      <h2 class="display bottle-win ${size}" id="recipe-title">${esc(b.name)}</h2>
       <div class="row">
         <button class="btn primary" data-r="again">Nog eens draaien</button>
         <button class="btn" data-r="close">Sluiten</button>

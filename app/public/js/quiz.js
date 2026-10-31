@@ -1,5 +1,5 @@
 // Quiz on the touchscreen: setup (type + options) and the running game.
-import { $, esc, call, toast, LETTERS, remaining, confirmBox } from './ui.js';
+import { $, esc, call, toast, LETTERS, remaining, confirmBox, THEMES } from './ui.js';
 import { PARTY_OF_THEME } from './tiles.js';
 
 let ctx;
@@ -16,9 +16,28 @@ const STEPPERS = {
 };
 const POP_TYPES = [
   { id: 'year', label: 'Jaartal' },
+  { id: 'decade', label: 'Decennium' },
   { id: 'artist', label: 'Artiest' },
+  { id: 'title', label: 'Titel' },
+  { id: 'featured', label: 'Wie zingt er mee' },
   { id: 'first', label: 'Wat kwam eerst' },
+  { id: 'earlier', label: 'Ouder of nieuwer' },
+  { id: 'oddone', label: 'Welke hoort er niet bij' },
+  { id: 'lyric', label: 'Uit welk nummer komt deze zin' },
+  { id: 'finish', label: 'Maak de zin af' },
 ];
+const INTRO_MODES = [
+  { id: 'intro', label: 'Begin van het nummer' },
+  { id: 'chorus', label: 'Refreinronde · midden van het nummer' },
+  { id: 'speed', label: 'Snelle ronde · 3 seconden' },
+];
+// themed sets only show in a look of that party (or look group, e.g. Kinderfeest)
+const lookOk = (x) => {
+  if (!x.look) return true;
+  const theme = ctx.state.settings.theme;
+  const here = [PARTY_OF_THEME[theme], THEMES[theme]?.group].filter(Boolean);
+  return [].concat(x.look).some((l) => here.includes(l));
+};
 // label of a question set in the bar's language
 const setLabel = (x) => (opts?.lang === 'en' ? x.en : x.nl);
 const setInfo = (x) => (opts?.lang === 'en' ? x.enInfo : x.nlInfo);
@@ -71,7 +90,9 @@ function renderSetup() {
 
   if (music) {
     if (!opts.spotifyReady) html += `<p class="warn">Spotify is nog niet gekoppeld; muziekspellen werken pas daarna.</p>`;
-    html += setPicker('Muziek', opts.musicSets, 'data-mset', s.set || 'hits');
+    const msets = opts.musicSets.filter(lookOk);
+    if (!msets.some((x) => x.id === s.set)) s.set = 'hits';
+    html += setPicker('Muziek', msets, 'data-mset', s.set || 'hits');
   }
   if (music && s.set === 'spotify') {
     html += `<div class="opt"><span class="mono muted">Genres · tik = mee, nog eens = uitsluiten, niets gekozen = alles</span><div class="chips">
@@ -90,6 +111,11 @@ function renderSetup() {
     if (type === 'popquiz') {
       html += `<div class="opt"><span class="mono muted">Soorten vragen</span><div class="chips">
         ${POP_TYPES.map((t) => chip(t.label, `data-qtype="${t.id}"`, s.types?.includes(t.id))).join('')}
+      </div></div>`;
+    }
+    if (type === 'intro') {
+      html += `<div class="opt"><span class="mono muted">Wat hoor je</span><div class="chips">
+        ${INTRO_MODES.map((m) => chip(m.label, `data-imode="${m.id}"`, (s.introMode || 'intro') === m.id)).join('')}
       </div></div>`;
     }
   } else {
@@ -155,6 +181,7 @@ function onOptionClick(e) {
   if (d.mset) s.set = d.mset;
   if (d.lang) s.lang = d.lang;
   if (d.speed) s.speed = d.speed === '1';
+  if (d.imode) s.introMode = d.imode;
   if (d.step) {
     const cfg = STEPPERS[d.step];
     s[d.step] = Math.max(cfg.min, Math.min(cfg.max, Number(s[d.step]) + cfg.step * Number(d.dir)));

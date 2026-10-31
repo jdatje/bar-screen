@@ -11,7 +11,7 @@ import * as spotify from './lib/spotify.js';
 import * as bank from './lib/bank.js';
 import * as bar from './lib/bar.js';
 import * as cocktails from './lib/cocktails.js';
-import { getSourceOptions, MUSIC_SETS } from './lib/musicpool.js';
+import { getSourceOptions, musicSetsForScreen } from './lib/musicpool.js';
 import { Game } from './lib/game.js';
 import { load, save } from './lib/store.js';
 import * as diag from './lib/diag.js';
@@ -61,6 +61,14 @@ for (const t of ['intro', 'popquiz']) quizDefaults[t].set ||= 'hits';
 if (!quizDefaults.pubquiz.setChosen) {
   quizDefaults.pubquiz.source = 'cafe';
   quizDefaults.pubquiz.setChosen = true;
+}
+// New popquiz question types (Nov 2026): turn them all on once for setups that still had only the first three
+if (!quizDefaults.popquiz.typesV2) {
+  const old = quizDefaults.popquiz.types || [];
+  if (!old.length || (old.length <= 3 && old.every((t) => ['year', 'artist', 'first'].includes(t)))) {
+    quizDefaults.popquiz.types = ['year', 'artist', 'first', 'decade', 'title', 'featured', 'oddone', 'earlier', 'lyric', 'finish'];
+  }
+  quizDefaults.popquiz.typesV2 = true;
 }
 // All bundled questions have a Dutch version, so Dutch is always the default
 quizDefaults.pubquiz.lang = 'nl';
@@ -161,6 +169,30 @@ async function syncBotc() {
 }
 setInterval(syncBotc, 10000);
 setTimeout(syncBotc, 2000);
+
+// ---------- Network status (connection icon on the screen) ----------
+// Which links are up (cable, Wi-Fi) and whether the internet answers. The app
+// runs with the host's network, so it sees the PC's own interfaces.
+let net = { cable: false, wifi: false, internet: false, checked: 0 };
+async function internetOk() {
+  for (const url of ['http://connectivitycheck.gstatic.com/generate_204', 'https://1.1.1.1/cdn-cgi/trace', 'https://api.spotify.com/v1']) {
+    try {
+      await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(4000) });
+      return true; // any answer (even 401) means we got out
+    } catch {}
+  }
+  return false;
+}
+async function checkNet() {
+  const nets = os.networkInterfaces();
+  const up = (re) => Object.entries(nets).some(([name, list]) => re.test(name) && (list || []).some((a) => a.family === 'IPv4' && !a.internal));
+  const next = { cable: up(/^(eth|en)/), wifi: up(/^(wl|wifi)/), internet: await internetOk(), checked: Date.now() };
+  const changed = next.cable !== net.cable || next.wifi !== net.wifi || next.internet !== net.internet;
+  net = next;
+  if (changed) io.to('screen').emit('net', net);
+}
+setInterval(checkNet, 15000);
+setTimeout(checkNet, 1500);
 
 // ---------- Room & players ----------
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no I, O, 0, 1
@@ -354,6 +386,7 @@ const screenState = () => ({
   settings: publicSettings(),
   themes: THEMES,
   botc: botcState(),
+  net,
   room: { code: room.code, joinUrl: room.joinUrl, qr: room.qr, adminUrl: room.adminUrl, adminQr: room.adminQr, wifiSsid: room.wifiSsid, wifiQr: room.wifiQr },
   players: playerList(),
   player: publicPlayer(),
@@ -782,7 +815,7 @@ io.on('connection', (socket) => {
       difficulties: bank.DIFFICULTIES,
       difficultyLabels: settings.language === 'en' ? bank.DIFFICULTY_EN : null,
       sets: bank.SETS,
-      musicSets: MUSIC_SETS,
+      musicSets: musicSetsForScreen(),
       lang: settings.language,
       ai: bank.aiAvailable(),
       bank: bank.stats(),

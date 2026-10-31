@@ -3,1434 +3,4063 @@
 "title": "Bohemian Rhapsody",
 "artist": "Queen",
 "year": 1975,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Don't Stop Me Now",
 "artist": "Queen",
 "year": 1979,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "We Will Rock You",
 "artist": "Queen",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Another One Bites the Dust",
 "artist": "Queen",
 "year": 1980,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hotel California",
 "artist": "Eagles",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Stairway to Heaven",
 "artist": "Led Zeppelin",
 "year": 1971,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Imagine",
 "artist": "John Lennon",
 "year": 1971,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hey Jude",
 "artist": "The Beatles",
 "year": 1968,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Let It Be",
 "artist": "The Beatles",
 "year": 1970,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Here Comes the Sun",
 "artist": "The Beatles",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Yesterday",
 "artist": "The Beatles",
 "year": 1965,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "(I Can't Get No) Satisfaction",
 "artist": "The Rolling Stones",
 "year": 1965,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Paint It Black",
 "artist": "The Rolling Stones",
 "year": 1966,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Billie Jean",
 "artist": "Michael Jackson",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Thriller",
 "artist": "Michael Jackson",
 "year": 1982,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Beat It",
 "artist": "Michael Jackson",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Smooth Criminal",
 "artist": "Michael Jackson",
 "year": 1988,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Like a Prayer",
 "artist": "Madonna",
 "year": 1989,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Like a Virgin",
 "artist": "Madonna",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Purple Rain",
 "artist": "Prince",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Kiss",
 "artist": "Prince",
 "year": 1986,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Sweet Child O' Mine",
 "artist": "Guns N' Roses",
 "year": 1987,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Livin' on a Prayer",
 "artist": "Bon Jovi",
 "year": 1986,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear"
+]
 },
 {
 "title": "It's My Life",
 "artist": "Bon Jovi",
 "year": 2000,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Smells Like Teen Spirit",
 "artist": "Nirvana",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Wonderwall",
 "artist": "Oasis",
 "year": 1995,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Don't Look Back in Anger",
 "artist": "Oasis",
 "year": 1996,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Mr. Brightside",
 "artist": "The Killers",
 "year": 2004,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear"
+]
 },
 {
 "title": "Seven Nation Army",
 "artist": "The White Stripes",
 "year": 2003,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "Africa",
 "artist": "Toto",
 "year": 1982,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Take On Me",
 "artist": "a-ha",
 "year": 1985,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Sweet Dreams (Are Made of This)",
 "artist": "Eurythmics",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Girls Just Want to Have Fun",
 "artist": "Cyndi Lauper",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "I Wanna Dance with Somebody (Who Loves Me)",
 "artist": "Whitney Houston",
 "year": 1987,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear"
+]
 },
 {
 "title": "I Will Always Love You",
 "artist": "Whitney Houston",
 "year": 1992,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Dancing Queen",
 "artist": "ABBA",
 "year": 1976,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear",
+"oktoberfest"
+]
 },
 {
 "title": "Mamma Mia",
 "artist": "ABBA",
 "year": 1975,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"kids"
+]
 },
 {
 "title": "Waterloo",
 "artist": "ABBA",
 "year": 1974,
-"nl": false
+"nl": false,
+"tags": [
+"eurovision"
+]
 },
 {
 "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
 "artist": "ABBA",
 "year": 1979,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "Stayin' Alive",
 "artist": "Bee Gees",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Night Fever",
 "artist": "Bee Gees",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "I Will Survive",
 "artist": "Gloria Gaynor",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Le Freak",
 "artist": "Chic",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "September",
 "artist": "Earth, Wind & Fire",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "Y.M.C.A.",
 "artist": "Village People",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"kids",
+"oktoberfest"
+]
 },
 {
 "title": "Dancing in the Dark",
 "artist": "Bruce Springsteen",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Born in the U.S.A.",
 "artist": "Bruce Springsteen",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Every Breath You Take",
 "artist": "The Police",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Roxanne",
 "artist": "The Police",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Sultans of Swing",
 "artist": "Dire Straits",
 "year": 1978,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Money for Nothing",
 "artist": "Dire Straits",
 "year": 1985,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Wish You Were Here",
 "artist": "Pink Floyd",
 "year": 1975,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Another Brick in the Wall, Pt. 2",
 "artist": "Pink Floyd",
 "year": 1979,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Highway to Hell",
 "artist": "AC/DC",
 "year": 1979,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Back in Black",
 "artist": "AC/DC",
 "year": 1980,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Thunderstruck",
 "artist": "AC/DC",
 "year": 1990,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Enter Sandman",
 "artist": "Metallica",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Nothing Else Matters",
 "artist": "Metallica",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Zombie",
 "artist": "The Cranberries",
 "year": 1994,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Linger",
 "artist": "The Cranberries",
 "year": 1993,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "With or Without You",
 "artist": "U2",
 "year": 1987,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "One",
 "artist": "U2",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Under the Bridge",
 "artist": "Red Hot Chili Peppers",
 "year": 1992,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Californication",
 "artist": "Red Hot Chili Peppers",
 "year": 1999,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Losing My Religion",
 "artist": "R.E.M.",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Creep",
 "artist": "Radiohead",
 "year": 1992,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Yellow",
 "artist": "Coldplay",
 "year": 2000,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Viva la Vida",
 "artist": "Coldplay",
 "year": 2008,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Fix You",
 "artist": "Coldplay",
 "year": 2005,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Clocks",
 "artist": "Coldplay",
 "year": 2002,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Rolling in the Deep",
 "artist": "Adele",
 "year": 2010,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Someone Like You",
 "artist": "Adele",
 "year": 2011,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hello",
 "artist": "Adele",
 "year": 2015,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Rehab",
 "artist": "Amy Winehouse",
 "year": 2006,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Back to Black",
 "artist": "Amy Winehouse",
 "year": 2006,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Valerie",
 "artist": "Mark Ronson",
 "year": 2007,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Crazy in Love",
 "artist": "Beyoncé",
 "year": 2003,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Single Ladies (Put a Ring on It)",
 "artist": "Beyoncé",
 "year": 2008,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Umbrella",
 "artist": "Rihanna",
 "year": 2007,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Toxic",
 "artist": "Britney Spears",
 "year": 2003,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "...Baby One More Time",
 "artist": "Britney Spears",
 "year": 1998,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Wannabe",
 "artist": "Spice Girls",
 "year": 1996,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "I Want It That Way",
 "artist": "Backstreet Boys",
 "year": 1999,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Everybody (Backstreet's Back)",
 "artist": "Backstreet Boys",
 "year": 1997,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Bye Bye Bye",
 "artist": "*NSYNC",
 "year": 2000,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hey Ya!",
 "artist": "OutKast",
 "year": 2003,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "In Da Club",
 "artist": "50 Cent",
 "year": 2003,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Lose Yourself",
 "artist": "Eminem",
 "year": 2002,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Without Me",
 "artist": "Eminem",
 "year": 2002,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Gangsta's Paradise",
 "artist": "Coolio",
 "year": 1995,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Empire State of Mind",
 "artist": "JAY-Z",
 "year": 2009,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Get Lucky",
 "artist": "Daft Punk",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": [
+"newyear",
+"summer"
+]
 },
 {
 "title": "One More Time",
 "artist": "Daft Punk",
 "year": 2000,
-"nl": false
+"nl": false,
+"tags": [
+"newyear"
+]
 },
 {
 "title": "Happy",
 "artist": "Pharrell Williams",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": [
+"film",
+"newyear",
+"kids"
+]
 },
 {
 "title": "Uptown Funk",
 "artist": "Mark Ronson",
 "year": 2014,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear"
+]
 },
 {
 "title": "Shape of You",
 "artist": "Ed Sheeran",
 "year": 2017,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Perfect",
 "artist": "Ed Sheeran",
 "year": 2017,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Thinking Out Loud",
 "artist": "Ed Sheeran",
 "year": 2014,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Blinding Lights",
 "artist": "The Weeknd",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Levitating",
 "artist": "Dua Lipa",
 "year": 2020,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Don't Start Now",
 "artist": "Dua Lipa",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Bad Guy",
 "artist": "Billie Eilish",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Shake It Off",
 "artist": "Taylor Swift",
 "year": 2014,
-"nl": false
+"nl": false,
+"tags": [
+"kids"
+]
 },
 {
 "title": "Blank Space",
 "artist": "Taylor Swift",
 "year": 2014,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Like a Rolling Stone",
 "artist": "Bob Dylan",
 "year": 1965,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hallelujah",
 "artist": "Jeff Buckley",
 "year": 1994,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Hurt",
 "artist": "Johnny Cash",
 "year": 2002,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Sweet Caroline",
 "artist": "Neil Diamond",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"oktoberfest"
+]
 },
 {
 "title": "Dancing On My Own",
 "artist": "Robyn",
 "year": 2010,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Poker Face",
 "artist": "Lady Gaga",
 "year": 2008,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Bad Romance",
 "artist": "Lady Gaga",
 "year": 2009,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Shallow",
 "artist": "Lady Gaga",
 "year": 2018,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Somebody That I Used to Know",
 "artist": "Gotye",
 "year": 2011,
-"nl": false
+"nl": false,
+"tags": [
+"onehit"
+]
 },
 {
 "title": "Proud Mary",
 "artist": "Creedence Clearwater Revival",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Fortunate Son",
 "artist": "Creedence Clearwater Revival",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Bad Moon Rising",
 "artist": "Creedence Clearwater Revival",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Respect",
 "artist": "Aretha Franklin",
 "year": 1967,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "What a Wonderful World",
 "artist": "Louis Armstrong",
 "year": 1967,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Feeling Good",
 "artist": "Nina Simone",
 "year": 1965,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Stand by Me",
 "artist": "Ben E. King",
 "year": 1961,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Johnny B. Goode",
 "artist": "Chuck Berry",
 "year": 1958,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Jailhouse Rock",
 "artist": "Elvis Presley",
 "year": 1957,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Suspicious Minds",
 "artist": "Elvis Presley",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Can't Help Falling in Love",
 "artist": "Elvis Presley",
 "year": 1961,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Heroes",
 "artist": "David Bowie",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Let's Dance",
 "artist": "David Bowie",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Space Oddity",
 "artist": "David Bowie",
 "year": 1969,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Rocket Man",
 "artist": "Elton John",
 "year": 1972,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Your Song",
 "artist": "Elton John",
 "year": 1970,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "I'm Still Standing",
 "artist": "Elton John",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Careless Whisper",
 "artist": "George Michael",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Wake Me Up Before You Go-Go",
 "artist": "Wham!",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Last Christmas",
 "artist": "Wham!",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Tainted Love",
 "artist": "Soft Cell",
 "year": 1981,
-"nl": false
+"nl": false,
+"tags": [
+"onehit"
+]
 },
 {
 "title": "Don't You Want Me",
 "artist": "The Human League",
 "year": 1981,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Relax",
 "artist": "Frankie Goes to Hollywood",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Never Gonna Give You Up",
 "artist": "Rick Astley",
 "year": 1987,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Total Eclipse of the Heart",
 "artist": "Bonnie Tyler",
 "year": 1983,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Eye of the Tiger",
 "artist": "Survivor",
 "year": 1982,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Don't Stop Believin'",
 "artist": "Journey",
 "year": 1981,
-"nl": false
+"nl": false,
+"tags": [
+"newyear"
+]
 },
 {
 "title": "Jump",
 "artist": "Van Halen",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "The Final Countdown",
 "artist": "Europe",
 "year": 1986,
-"nl": false
+"nl": false,
+"tags": [
+"newyear"
+]
 },
 {
 "title": "Black or White",
 "artist": "Michael Jackson",
 "year": 1991,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "No Woman, No Cry",
 "artist": "Bob Marley & The Wailers",
 "year": 1974,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Three Little Birds",
 "artist": "Bob Marley & The Wailers",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Superstition",
 "artist": "Stevie Wonder",
 "year": 1972,
-"nl": false
+"nl": false,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Ain't No Mountain High Enough",
 "artist": "Marvin Gaye",
 "year": 1967,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "My Girl",
 "artist": "The Temptations",
 "year": 1964,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Mr. Blue Sky",
 "artist": "Electric Light Orchestra",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": [
+"film"
+]
 },
 {
 "title": "Go Your Own Way",
 "artist": "Fleetwood Mac",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Dreams",
 "artist": "Fleetwood Mac",
 "year": 1977,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Summer of '69",
 "artist": "Bryan Adams",
 "year": 1984,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Everybody Hurts",
 "artist": "R.E.M.",
 "year": 1992,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Song 2",
 "artist": "Blur",
 "year": 1997,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Bitter Sweet Symphony",
 "artist": "The Verve",
 "year": 1997,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Torn",
 "artist": "Natalie Imbruglia",
 "year": 1997,
-"nl": false
+"nl": false,
+"tags": [
+"onehit"
+]
 },
 {
 "title": "Believe",
 "artist": "Cher",
 "year": 1998,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Mambo No. 5 (a Little Bit of...)",
 "artist": "Lou Bega",
 "year": 1999,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"onehit",
+"summer"
+]
 },
 {
 "title": "Macarena",
 "artist": "Los Del Rio",
 "year": 1993,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"onehit",
+"summer",
+"kids"
+]
 },
 {
 "title": "Barbie Girl",
 "artist": "Aqua",
 "year": 1997,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"kids"
+]
 },
 {
 "title": "Blue (Da Ba Dee)",
 "artist": "Eiffel 65",
 "year": 1998,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"onehit"
+]
 },
 {
 "title": "Freed from Desire",
 "artist": "Gala",
 "year": 1996,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear",
+"oktoberfest"
+]
 },
 {
 "title": "What Is Love",
 "artist": "Haddaway",
 "year": 1993,
-"nl": false
+"nl": false,
+"tags": [
+"onehit"
+]
 },
 {
 "title": "Rhythm Is a Dancer",
 "artist": "Snap!",
 "year": 1992,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"onehit",
+"newyear"
+]
 },
 {
 "title": "Sandstorm",
 "artist": "Darude",
 "year": 1999,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"onehit"
+]
 },
 {
 "title": "Levels",
 "artist": "Avicii",
 "year": 2011,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "Wake Me Up",
 "artist": "Avicii",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": [
+"party"
+]
 },
 {
 "title": "Titanium",
 "artist": "David Guetta",
 "year": 2011,
-"nl": false
+"nl": false,
+"tags": [
+"party",
+"newyear"
+]
 },
 {
 "title": "Despacito",
 "artist": "Luis Fonsi",
 "year": 2017,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Counting Stars",
 "artist": "OneRepublic",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Radioactive",
 "artist": "Imagine Dragons",
 "year": 2012,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Believer",
 "artist": "Imagine Dragons",
 "year": 2017,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Take Me to Church",
 "artist": "Hozier",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Riptide",
 "artist": "Vance Joy",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": [
+"onehit",
+"summer"
+]
 },
 {
 "title": "Pompeii",
 "artist": "Bastille",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Rather Be",
 "artist": "Clean Bandit",
 "year": 2014,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "Royals",
 "artist": "Lorde",
 "year": 2013,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Watermelon Sugar",
 "artist": "Harry Styles",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": [
+"summer"
+]
 },
 {
 "title": "As It Was",
 "artist": "Harry Styles",
 "year": 2022,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "drivers license",
 "artist": "Olivia Rodrigo",
 "year": 2021,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Flowers",
 "artist": "Miley Cyrus",
 "year": 2023,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Dance Monkey",
 "artist": "Tones And I",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": [
+"onehit",
+"kids"
+]
 },
 {
 "title": "Old Town Road",
 "artist": "Lil Nas X",
 "year": 2019,
-"nl": false
+"nl": false,
+"tags": []
 },
 {
 "title": "Zoutelande",
 "artist": "BLØF",
 "year": 2017,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"summer"
+]
 },
 {
 "title": "Aan de kust",
 "artist": "BLØF",
 "year": 1997,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"summer"
+]
 },
 {
 "title": "Liefs uit Londen",
 "artist": "Racoon",
 "year": 2007,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Oceaan",
 "artist": "Racoon",
 "year": 2010,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Het is een nacht... (Levensecht)",
 "artist": "Guus Meeuwis",
 "year": 1995,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"party",
+"oktoberfest"
+]
 },
 {
 "title": "Zij gelooft in mij",
 "artist": "André Hazes",
 "year": 1981,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Bloed, zweet en tranen",
 "artist": "André Hazes",
 "year": 2002,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Een beetje verliefd",
 "artist": "André Hazes",
 "year": 1984,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Leef",
 "artist": "André Hazes Jr.",
 "year": 2014,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Dromen zijn bedrog",
 "artist": "Marco Borsato",
 "year": 1994,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Rood",
 "artist": "Marco Borsato",
 "year": 2006,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Afscheid nemen bestaat niet",
 "artist": "Marco Borsato",
 "year": 2005,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Binnen",
 "artist": "Marco Borsato",
 "year": 2000,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Avond",
 "artist": "Boudewijn de Groot",
 "year": 1997,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Het land van Maas en Waal",
 "artist": "Boudewijn de Groot",
 "year": 1967,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Roller Coaster",
 "artist": "Danny Vera",
 "year": 2019,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Nobody's Wife",
 "artist": "Anouk",
 "year": 1997,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Girl",
 "artist": "Anouk",
 "year": 2004,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Birds",
 "artist": "Anouk",
 "year": 2013,
-"nl": true
+"nl": true,
+"tags": [
+"eurovision"
+]
 },
 {
 "title": "Calm After the Storm",
 "artist": "The Common Linnets",
 "year": 2014,
-"nl": true
+"nl": true,
+"tags": [
+"eurovision"
+]
 },
 {
 "title": "Arcade",
 "artist": "Duncan Laurence",
 "year": 2019,
-"nl": true
+"nl": true,
+"tags": [
+"eurovision"
+]
 },
 {
 "title": "Europapa",
 "artist": "Joost Klein",
 "year": 2024,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"eurovision",
+"party"
+]
 },
 {
 "title": "Venus",
 "artist": "Shocking Blue",
 "year": 1969,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Radar Love",
 "artist": "Golden Earring",
 "year": 1973,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Twilight Zone",
 "artist": "Golden Earring",
 "year": 1982,
-"nl": true
+"nl": true,
+"tags": [
+"halloween"
+]
 },
 {
 "title": "Pa",
 "artist": "Doe Maar",
 "year": 1983,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Is dit alles",
 "artist": "Doe Maar",
 "year": 1982,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "De bom",
 "artist": "Doe Maar",
 "year": 1983,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Oerend hard",
 "artist": "Normaal",
 "year": 1977,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"party",
+"oktoberfest"
+]
 },
 {
 "title": "Mag ik dan bij jou",
 "artist": "Claudia de Breij",
 "year": 2011,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Zing, vecht, huil, bid, lach, werk en bewonder",
 "artist": "Ramses Shaffy",
 "year": 1969,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Laat me",
 "artist": "Ramses Shaffy",
 "year": 1978,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Het dorp",
 "artist": "Wim Sonneveld",
 "year": 1974,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "15 miljoen mensen",
 "artist": "Fluitsma & Van Tijn",
 "year": 1996,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"party"
+]
 },
 {
 "title": "Kom van dat dak af",
 "artist": "Peter Koelewijn",
 "year": 1961,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Drank & Drugs",
 "artist": "Lil Kleine",
 "year": 2015,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"party"
+]
 },
 {
 "title": "Reünie",
 "artist": "Snelle",
 "year": 2019,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Smoorverliefd",
 "artist": "Snelle",
 "year": 2019,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Blauwe dag",
 "artist": "Suzan & Freek",
 "year": 2019,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"summer"
+]
 },
 {
 "title": "Als het avond is",
 "artist": "Suzan & Freek",
 "year": 2018,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Streets",
 "artist": "Kensington",
 "year": 2014,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "World of Hurt",
 "artist": "Ilse DeLange",
 "year": 1998,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "A Night Like This",
 "artist": "Caro Emerald",
 "year": 2009,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Back It Up",
 "artist": "Caro Emerald",
 "year": 2009,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Ding-a-dong",
 "artist": "Teach-In",
 "year": 1975,
-"nl": true
+"nl": true,
+"tags": [
+"eurovision",
+"onehit"
+]
 },
 {
 "title": "Een beetje",
 "artist": "Teddy Scholten",
 "year": 1959,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"eurovision"
+]
 },
 {
 "title": "Amsterdam",
 "artist": "Maggie MacNeal",
 "year": 1980,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig",
+"eurovision"
+]
 },
 {
 "title": "Als de morgen is gekomen",
 "artist": "Jan Smit",
 "year": 2006,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Wit licht",
 "artist": "Marco Borsato",
 "year": 2008,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Ik leef niet meer voor jou",
 "artist": "Marco Borsato",
 "year": 2008,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Toen ik je zag",
 "artist": "Hero",
 "year": 2007,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Outlaw in 'Em",
 "artist": "Waylon",
 "year": 2018,
-"nl": true
+"nl": true,
+"tags": []
 },
 {
 "title": "Ik neem je mee",
 "artist": "Gers Pardoel",
 "year": 2011,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Bagagedrager",
 "artist": "Gers Pardoel",
 "year": 2011,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Kronenburg Park",
 "artist": "Frank Boeijen Groep",
 "year": 1985,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
 },
 {
 "title": "Zwart wit",
 "artist": "Frank Boeijen Groep",
 "year": 1984,
-"nl": true
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Ghostbusters",
+"artist": "Ray Parker Jr.",
+"year": 1984,
+"nl": false,
+"tags": [
+"halloween",
+"film"
+]
+},
+{
+"title": "Monster Mash",
+"artist": "Bobby \"Boris\" Pickett",
+"year": 1962,
+"nl": false,
+"tags": [
+"halloween",
+"onehit"
+]
+},
+{
+"title": "Somebody's Watching Me",
+"artist": "Rockwell",
+"year": 1984,
+"nl": false,
+"tags": [
+"halloween",
+"onehit"
+]
+},
+{
+"title": "Spooky, Scary Skeletons",
+"artist": "Andrew Gold",
+"year": 1996,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "This Is Halloween",
+"artist": "The Citizens of Halloween",
+"year": 1993,
+"nl": false,
+"tags": [
+"halloween",
+"film",
+"kids"
+]
+},
+{
+"title": "Disturbia",
+"artist": "Rihanna",
+"year": 2008,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Bloody Mary",
+"artist": "Lady Gaga",
+"year": 2011,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Dead Man's Party",
+"artist": "Oingo Boingo",
+"year": 1985,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Psycho Killer",
+"artist": "Talking Heads",
+"year": 1977,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "I Put a Spell on You",
+"artist": "Screamin' Jay Hawkins",
+"year": 1956,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Season of the Witch",
+"artist": "Donovan",
+"year": 1966,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Black Magic Woman",
+"artist": "Santana",
+"year": 1970,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Witchy Woman",
+"artist": "Eagles",
+"year": 1972,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Werewolves of London",
+"artist": "Warren Zevon",
+"year": 1978,
+"nl": false,
+"tags": [
+"halloween",
+"onehit"
+]
+},
+{
+"title": "Ghost Town",
+"artist": "The Specials",
+"year": 1981,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Heads Will Roll",
+"artist": "Yeah Yeah Yeahs",
+"year": 2009,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "The Phantom of the Opera",
+"artist": "Sarah Brightman",
+"year": 1986,
+"nl": false,
+"tags": [
+"halloween",
+"film"
+]
+},
+{
+"title": "Abracadabra",
+"artist": "Steve Miller Band",
+"year": 1982,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Love Potion No. 9",
+"artist": "The Searchers",
+"year": 1964,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Bark at the Moon",
+"artist": "Ozzy Osbourne",
+"year": 1983,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Witch Doctor",
+"artist": "David Seville",
+"year": 1958,
+"nl": false,
+"tags": [
+"halloween",
+"onehit"
+]
+},
+{
+"title": "Mary On A Cross",
+"artist": "Ghost",
+"year": 2019,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Spellbound",
+"artist": "Siouxsie and the Banshees",
+"year": 1981,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "People Are Strange",
+"artist": "The Doors",
+"year": 1967,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Sympathy for the Devil",
+"artist": "The Rolling Stones",
+"year": 1968,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "(Don't Fear) The Reaper",
+"artist": "Blue Öyster Cult",
+"year": 1976,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Calling All the Monsters",
+"artist": "China Anne McClain",
+"year": 2011,
+"nl": false,
+"tags": [
+"halloween",
+"kids"
+]
+},
+{
+"title": "Murder on the Dancefloor",
+"artist": "Sophie Ellis-Bextor",
+"year": 2001,
+"nl": false,
+"tags": [
+"halloween",
+"party"
+]
+},
+{
+"title": "Running Up That Hill (A Deal with God)",
+"artist": "Kate Bush",
+"year": 1985,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Atemlos durch die Nacht",
+"artist": "Helene Fischer",
+"year": 2013,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Skandal im Sperrbezirk",
+"artist": "Spider Murphy Gang",
+"year": 1981,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Major Tom (Völlig losgelöst)",
+"artist": "Peter Schilling",
+"year": 1983,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "99 Luftballons",
+"artist": "Nena",
+"year": 1983,
+"nl": false,
+"tags": [
+"oktoberfest",
+"onehit"
+]
+},
+{
+"title": "Ein Stern (... der deinen Namen trägt)",
+"artist": "DJ Ötzi",
+"year": 2007,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Hey Baby (Uhh, Ahh)",
+"artist": "DJ Ötzi",
+"year": 2000,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Anton aus Tirol",
+"artist": "DJ Ötzi",
+"year": 1999,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Layla",
+"artist": "DJ Robin",
+"year": 2022,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Cordula Grün",
+"artist": "Josh.",
+"year": 2018,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Fürstenfeld",
+"artist": "STS",
+"year": 1984,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Take Me Home, Country Roads",
+"artist": "John Denver",
+"year": 1971,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Hulapalu",
+"artist": "Andreas Gabalier",
+"year": 2015,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "I sing a Liad für di",
+"artist": "Andreas Gabalier",
+"year": 2011,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Verdammt, ich lieb' dich",
+"artist": "Matthias Reim",
+"year": 1990,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Griechischer Wein",
+"artist": "Udo Jürgens",
+"year": 1974,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Aber bitte mit Sahne",
+"artist": "Udo Jürgens",
+"year": 1976,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Ich war noch niemals in New York",
+"artist": "Udo Jürgens",
+"year": 1982,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Er gehört zu mir",
+"artist": "Marianne Rosenberg",
+"year": 1975,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Marmor, Stein und Eisen bricht",
+"artist": "Drafi Deutscher",
+"year": 1965,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Dschinghis Khan",
+"artist": "Dschinghis Khan",
+"year": 1979,
+"nl": false,
+"tags": [
+"oktoberfest",
+"eurovision"
+]
+},
+{
+"title": "Moskau",
+"artist": "Dschinghis Khan",
+"year": 1979,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Tage wie diese",
+"artist": "Die Toten Hosen",
+"year": 2012,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "1000 und 1 Nacht (Zoom!)",
+"artist": "Klaus Lage",
+"year": 1984,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Da Da Da",
+"artist": "Trio",
+"year": 1982,
+"nl": false,
+"tags": [
+"oktoberfest",
+"onehit"
+]
+},
+{
+"title": "Alles nur geklaut",
+"artist": "Die Prinzen",
+"year": 1993,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Zombie Nation",
+"artist": "Kernkraft 400",
+"year": 1999,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party",
+"onehit"
+]
+},
+{
+"title": "Wahnsinn",
+"artist": "Wolfgang Petry",
+"year": 1983,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Polonaise Blankenese",
+"artist": "Gottlieb Wendehals",
+"year": 1981,
+"nl": false,
+"tags": [
+"oktoberfest",
+"party"
+]
+},
+{
+"title": "Theo, wir fahr'n nach Lodz",
+"artist": "Vicky Leandros",
+"year": 1974,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Rock Me Amadeus",
+"artist": "Falco",
+"year": 1985,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Der Kommissar",
+"artist": "Falco",
+"year": 1981,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Ohne dich (schlaf' ich heut' Nacht nicht ein)",
+"artist": "Münchener Freiheit",
+"year": 1985,
+"nl": false,
+"tags": [
+"oktoberfest"
+]
+},
+{
+"title": "Happy New Year",
+"artist": "ABBA",
+"year": 1980,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Celebration",
+"artist": "Kool & The Gang",
+"year": 1980,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Let's Get It Started",
+"artist": "Black Eyed Peas",
+"year": 2004,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "I Gotta Feeling",
+"artist": "Black Eyed Peas",
+"year": 2009,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Party Rock Anthem",
+"artist": "LMFAO",
+"year": 2011,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "1999",
+"artist": "Prince",
+"year": 1982,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Firework",
+"artist": "Katy Perry",
+"year": 2010,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Good Feeling",
+"artist": "Flo Rida",
+"year": 2011,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Timber",
+"artist": "Pitbull",
+"year": 2013,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Give Me Everything",
+"artist": "Pitbull",
+"year": 2011,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Shut Up and Dance",
+"artist": "WALK THE MOON",
+"year": 2014,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Raise Your Glass",
+"artist": "P!nk",
+"year": 2010,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "New Year's Day",
+"artist": "U2",
+"year": 1983,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "CAN'T STOP THE FEELING!",
+"artist": "Justin Timberlake",
+"year": 2016,
+"nl": false,
+"tags": [
+"newyear",
+"film",
+"kids"
+]
+},
+{
+"title": "We Are Family",
+"artist": "Sister Sledge",
+"year": 1979,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Good Times",
+"artist": "Chic",
+"year": 1979,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Jump Around",
+"artist": "House of Pain",
+"year": 1992,
+"nl": false,
+"tags": [
+"newyear",
+"party",
+"onehit"
+]
+},
+{
+"title": "Gonna Make You Sweat (Everybody Dance Now)",
+"artist": "C+C Music Factory",
+"year": 1990,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Tonight Tonight",
+"artist": "Hot Chelle Rae",
+"year": 2011,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Dynamite",
+"artist": "Taio Cruz",
+"year": 2010,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Feel So Close",
+"artist": "Calvin Harris",
+"year": 2011,
+"nl": false,
+"tags": [
+"newyear"
+]
+},
+{
+"title": "Don't Stop the Music",
+"artist": "Rihanna",
+"year": 2007,
+"nl": false,
+"tags": [
+"newyear",
+"party"
+]
+},
+{
+"title": "Kokomo",
+"artist": "The Beach Boys",
+"year": 1988,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Surfin' U.S.A.",
+"artist": "The Beach Boys",
+"year": 1963,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "La Isla Bonita",
+"artist": "Madonna",
+"year": 1987,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Mi Gente",
+"artist": "J Balvin",
+"year": 2017,
+"nl": false,
+"tags": [
+"summer",
+"party"
+]
+},
+{
+"title": "Lambada",
+"artist": "Kaoma",
+"year": 1989,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Summer Nights",
+"artist": "John Travolta",
+"year": 1978,
+"nl": false,
+"tags": [
+"summer",
+"film"
+]
+},
+{
+"title": "Walking on Sunshine",
+"artist": "Katrina and the Waves",
+"year": 1985,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Summertime",
+"artist": "DJ Jazzy Jeff & The Fresh Prince",
+"year": 1991,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "In the Summertime",
+"artist": "Mungo Jerry",
+"year": 1970,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Summer",
+"artist": "Calvin Harris",
+"year": 2014,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Cheerleader",
+"artist": "OMI",
+"year": 2014,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Waka Waka (This Time for Africa)",
+"artist": "Shakira",
+"year": 2010,
+"nl": false,
+"tags": [
+"summer",
+"party"
+]
+},
+{
+"title": "Hips Don't Lie",
+"artist": "Shakira",
+"year": 2006,
+"nl": false,
+"tags": [
+"summer",
+"party"
+]
+},
+{
+"title": "Bailando",
+"artist": "Enrique Iglesias",
+"year": 2014,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Island in the Sun",
+"artist": "Weezer",
+"year": 2001,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Don't Worry Be Happy",
+"artist": "Bobby McFerrin",
+"year": 1988,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Red Red Wine",
+"artist": "UB40",
+"year": 1983,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Sunny",
+"artist": "Boney M.",
+"year": 1976,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Rivers of Babylon",
+"artist": "Boney M.",
+"year": 1978,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Daddy Cool",
+"artist": "Boney M.",
+"year": 1976,
+"nl": false,
+"tags": [
+"summer",
+"party"
+]
+},
+{
+"title": "Escape (The Piña Colada Song)",
+"artist": "Rupert Holmes",
+"year": 1979,
+"nl": false,
+"tags": [
+"summer",
+"onehit"
+]
+},
+{
+"title": "Margaritaville",
+"artist": "Jimmy Buffett",
+"year": 1977,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Day-O (The Banana Boat Song)",
+"artist": "Harry Belafonte",
+"year": 1956,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Under the Sea",
+"artist": "Samuel E. Wright",
+"year": 1989,
+"nl": false,
+"tags": [
+"summer",
+"film",
+"kids"
+]
+},
+{
+"title": "Dragostea Din Tei",
+"artist": "O-Zone",
+"year": 2003,
+"nl": false,
+"tags": [
+"summer",
+"party",
+"onehit"
+]
+},
+{
+"title": "Aserejé (The Ketchup Song)",
+"artist": "Las Ketchup",
+"year": 2002,
+"nl": false,
+"tags": [
+"summer",
+"party",
+"onehit"
+]
+},
+{
+"title": "Ai Se Eu Te Pego",
+"artist": "Michel Teló",
+"year": 2011,
+"nl": false,
+"tags": [
+"summer",
+"party",
+"onehit"
+]
+},
+{
+"title": "Gangnam Style",
+"artist": "PSY",
+"year": 2012,
+"nl": false,
+"tags": [
+"summer",
+"party",
+"onehit",
+"kids"
+]
+},
+{
+"title": "Cotton Eye Joe",
+"artist": "Rednex",
+"year": 1994,
+"nl": false,
+"tags": [
+"party",
+"kids"
+]
+},
+{
+"title": "Let It Go",
+"artist": "Idina Menzel",
+"year": 2013,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "Hakuna Matata",
+"artist": "Nathan Lane",
+"year": 1994,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "You've Got a Friend in Me",
+"artist": "Randy Newman",
+"year": 1995,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "How Far I'll Go",
+"artist": "Auliʻi Cravalho",
+"year": 2016,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "Baby Shark",
+"artist": "Pinkfong",
+"year": 2016,
+"nl": false,
+"tags": [
+"kids"
+]
+},
+{
+"title": "I Like to Move It",
+"artist": "Reel 2 Real",
+"year": 1993,
+"nl": false,
+"tags": [
+"kids",
+"party",
+"onehit"
+]
+},
+{
+"title": "Can You Feel the Love Tonight",
+"artist": "Elton John",
+"year": 1994,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "A Whole New World",
+"artist": "Peabo Bryson",
+"year": 1992,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "What Does the Fox Say?",
+"artist": "Ylvis",
+"year": 2013,
+"nl": false,
+"tags": [
+"kids",
+"onehit"
+]
+},
+{
+"title": "The Bare Necessities",
+"artist": "Phil Harris",
+"year": 1967,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "Supercalifragilisticexpialidocious",
+"artist": "Julie Andrews",
+"year": 1964,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "Try Everything",
+"artist": "Shakira",
+"year": 2016,
+"nl": false,
+"tags": [
+"kids",
+"film"
+]
+},
+{
+"title": "Vlieg met me mee (Het Avontuur)",
+"artist": "Paul de Leeuw",
+"year": 1994,
+"nl": true,
+"tags": [
+"kids",
+"nltalig"
+]
+},
+{
+"title": "My Heart Will Go On",
+"artist": "Céline Dion",
+"year": 1997,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Take My Breath Away",
+"artist": "Berlin",
+"year": 1986,
+"nl": false,
+"tags": [
+"film",
+"onehit"
+]
+},
+{
+"title": "(I've Had) The Time of My Life",
+"artist": "Bill Medley",
+"year": 1987,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Footloose",
+"artist": "Kenny Loggins",
+"year": 1984,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Danger Zone",
+"artist": "Kenny Loggins",
+"year": 1986,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Flashdance...What a Feeling",
+"artist": "Irene Cara",
+"year": 1983,
+"nl": false,
+"tags": [
+"film",
+"newyear"
+]
+},
+{
+"title": "Fame",
+"artist": "Irene Cara",
+"year": 1980,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Skyfall",
+"artist": "Adele",
+"year": 2012,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Don't You (Forget About Me)",
+"artist": "Simple Minds",
+"year": 1985,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "The Power of Love",
+"artist": "Huey Lewis & The News",
+"year": 1985,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Mrs. Robinson",
+"artist": "Simon & Garfunkel",
+"year": 1968,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Kiss from a Rose",
+"artist": "Seal",
+"year": 1994,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "(Everything I Do) I Do It for You",
+"artist": "Bryan Adams",
+"year": 1991,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Unchained Melody",
+"artist": "The Righteous Brothers",
+"year": 1965,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Oh, Pretty Woman",
+"artist": "Roy Orbison",
+"year": 1964,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Men in Black",
+"artist": "Will Smith",
+"year": 1997,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Live and Let Die",
+"artist": "Paul McCartney & Wings",
+"year": 1973,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Goldfinger",
+"artist": "Shirley Bassey",
+"year": 1964,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "City of Stars",
+"artist": "Ryan Gosling",
+"year": 2016,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "Up Where We Belong",
+"artist": "Joe Cocker",
+"year": 1982,
+"nl": false,
+"tags": [
+"film"
+]
+},
+{
+"title": "You're the One That I Want",
+"artist": "John Travolta",
+"year": 1978,
+"nl": false,
+"tags": [
+"film",
+"party"
+]
+},
+{
+"title": "I'll Be There for You",
+"artist": "The Rembrandts",
+"year": 1995,
+"nl": false,
+"tags": [
+"film",
+"onehit"
+]
+},
+{
+"title": "Euphoria",
+"artist": "Loreen",
+"year": 2012,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Tattoo",
+"artist": "Loreen",
+"year": 2023,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Hard Rock Hallelujah",
+"artist": "Lordi",
+"year": 2006,
+"nl": false,
+"tags": [
+"eurovision",
+"halloween"
+]
+},
+{
+"title": "Fairytale",
+"artist": "Alexander Rybak",
+"year": 2009,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Heroes",
+"artist": "Måns Zelmerlöw",
+"year": 2015,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Rise Like a Phoenix",
+"artist": "Conchita Wurst",
+"year": 2014,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Toy",
+"artist": "Netta",
+"year": 2018,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "ZITTI E BUONI",
+"artist": "Måneskin",
+"year": 2021,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Satellite",
+"artist": "Lena",
+"year": 2010,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Making Your Mind Up",
+"artist": "Bucks Fizz",
+"year": 1981,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Save Your Kisses for Me",
+"artist": "Brotherhood of Man",
+"year": 1976,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Nel blu dipinto di blu (Volare)",
+"artist": "Domenico Modugno",
+"year": 1958,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Hold Me Now",
+"artist": "Johnny Logan",
+"year": 1987,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Running Scared",
+"artist": "Ell & Nikki",
+"year": 2011,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Only Teardrops",
+"artist": "Emmelie de Forest",
+"year": 2013,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Diva",
+"artist": "Dana International",
+"year": 1998,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Love Shine a Light",
+"artist": "Katrina and the Waves",
+"year": 1997,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Molitva",
+"artist": "Marija Šerifović",
+"year": 2007,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Cha Cha Cha",
+"artist": "Käärijä",
+"year": 2023,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "SNAP",
+"artist": "Rosa Linn",
+"year": 2022,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Stefania",
+"artist": "Kalush Orchestra",
+"year": 2022,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Fuego",
+"artist": "Eleni Foureira",
+"year": 2018,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "SPACE MAN",
+"artist": "Sam Ryder",
+"year": 2022,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "Puppet on a String",
+"artist": "Sandie Shaw",
+"year": 1967,
+"nl": false,
+"tags": [
+"eurovision"
+]
+},
+{
+"title": "De Diepte",
+"artist": "S10",
+"year": 2022,
+"nl": true,
+"tags": [
+"eurovision",
+"nltalig"
+]
+},
+{
+"title": "Come On Eileen",
+"artist": "Dexys Midnight Runners",
+"year": 1982,
+"nl": false,
+"tags": [
+"onehit",
+"party"
+]
+},
+{
+"title": "Ice Ice Baby",
+"artist": "Vanilla Ice",
+"year": 1990,
+"nl": false,
+"tags": [
+"onehit",
+"party"
+]
+},
+{
+"title": "Who Let the Dogs Out",
+"artist": "Baha Men",
+"year": 2000,
+"nl": false,
+"tags": [
+"onehit",
+"party",
+"kids"
+]
+},
+{
+"title": "Tubthumping",
+"artist": "Chumbawamba",
+"year": 1997,
+"nl": false,
+"tags": [
+"onehit",
+"party"
+]
+},
+{
+"title": "I'm Gonna Be (500 Miles)",
+"artist": "The Proclaimers",
+"year": 1988,
+"nl": false,
+"tags": [
+"onehit",
+"party"
+]
+},
+{
+"title": "Video Killed the Radio Star",
+"artist": "The Buggles",
+"year": 1979,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Kung Fu Fighting",
+"artist": "Carl Douglas",
+"year": 1974,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Spirit in the Sky",
+"artist": "Norman Greenbaum",
+"year": 1969,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Mickey",
+"artist": "Toni Basil",
+"year": 1981,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "My Sharona",
+"artist": "The Knack",
+"year": 1979,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Breakfast at Tiffany's",
+"artist": "Deep Blue Something",
+"year": 1995,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Steal My Sunshine",
+"artist": "Len",
+"year": 1999,
+"nl": false,
+"tags": [
+"onehit",
+"summer"
+]
+},
+{
+"title": "Lemon Tree",
+"artist": "Fool's Garden",
+"year": 1995,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "No Rain",
+"artist": "Blind Melon",
+"year": 1992,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "How Bizarre",
+"artist": "OMC",
+"year": 1995,
+"nl": false,
+"tags": [
+"onehit",
+"summer"
+]
+},
+{
+"title": "Teenage Dirtbag",
+"artist": "Wheatus",
+"year": 2000,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Mmm Mmm Mmm Mmm",
+"artist": "Crash Test Dummies",
+"year": 1993,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "What's Up?",
+"artist": "4 Non Blondes",
+"year": 1992,
+"nl": false,
+"tags": [
+"onehit",
+"party"
+]
+},
+{
+"title": "Ik heb een toeter op mijn waterscooter",
+"artist": "Ome Henk",
+"year": 1996,
+"nl": true,
+"tags": [
+"party",
+"nltalig",
+"onehit"
+]
+},
+{
+"title": "Viva Hollandia",
+"artist": "Wolter Kroes",
+"year": 2008,
+"nl": true,
+"tags": [
+"party",
+"nltalig"
+]
+},
+{
+"title": "Links Rechts",
+"artist": "Snollebollekes",
+"year": 2014,
+"nl": true,
+"tags": [
+"party",
+"nltalig"
+]
+},
+{
+"title": "Iedereen is van de wereld",
+"artist": "The Scene",
+"year": 1990,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Pastorale",
+"artist": "Ramses Shaffy",
+"year": 1972,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Sterrenstof",
+"artist": "De Jeugd van Tegenwoordig",
+"year": 2010,
+"nl": true,
+"tags": [
+"nltalig",
+"party"
+]
+},
+{
+"title": "Watskeburt?!",
+"artist": "De Jeugd van Tegenwoordig",
+"year": 2005,
+"nl": true,
+"tags": [
+"nltalig",
+"party"
+]
+},
+{
+"title": "Pak maar m'n hand",
+"artist": "Nick & Simon",
+"year": 2009,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Kartonnen dozen",
+"artist": "Froukje",
+"year": 2021,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Noodgeval",
+"artist": "Goldband",
+"year": 2021,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "Hoe het danst",
+"artist": "Marco Borsato",
+"year": 2019,
+"nl": true,
+"tags": [
+"nltalig"
+]
+},
+{
+"title": "good 4 u",
+"artist": "Olivia Rodrigo",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "vampire",
+"artist": "Olivia Rodrigo",
+"year": 2023,
+"nl": false,
+"tags": []
+},
+{
+"title": "Anti-Hero",
+"artist": "Taylor Swift",
+"year": 2022,
+"nl": false,
+"tags": []
+},
+{
+"title": "STAY",
+"artist": "The Kid LAROI",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Peaches",
+"artist": "Justin Bieber",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Heat Waves",
+"artist": "Glass Animals",
+"year": 2020,
+"nl": false,
+"tags": []
+},
+{
+"title": "Bad Habits",
+"artist": "Ed Sheeran",
+"year": 2021,
+"nl": false,
+"tags": [
+"party"
+]
+},
+{
+"title": "Shivers",
+"artist": "Ed Sheeran",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Easy On Me",
+"artist": "Adele",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "MONTERO (Call Me By Your Name)",
+"artist": "Lil Nas X",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Kiss Me More",
+"artist": "Doja Cat",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Say So",
+"artist": "Doja Cat",
+"year": 2020,
+"nl": false,
+"tags": []
+},
+{
+"title": "Paint The Town Red",
+"artist": "Doja Cat",
+"year": 2023,
+"nl": false,
+"tags": []
+},
+{
+"title": "Savage Love (Laxed - Siren Beat)",
+"artist": "Jawsh 685",
+"year": 2020,
+"nl": false,
+"tags": [
+"onehit"
+]
+},
+{
+"title": "Mood",
+"artist": "24kGoldn",
+"year": 2020,
+"nl": false,
+"tags": []
+},
+{
+"title": "INDUSTRY BABY",
+"artist": "Lil Nas X",
+"year": 2021,
+"nl": false,
+"tags": []
+},
+{
+"title": "Unholy",
+"artist": "Sam Smith",
+"year": 2022,
+"nl": false,
+"tags": [
+"halloween"
+]
+},
+{
+"title": "Calm Down",
+"artist": "Rema",
+"year": 2022,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Last Night",
+"artist": "Morgan Wallen",
+"year": 2023,
+"nl": false,
+"tags": []
+},
+{
+"title": "Espresso",
+"artist": "Sabrina Carpenter",
+"year": 2024,
+"nl": false,
+"tags": [
+"summer"
+]
+},
+{
+"title": "Please Please Please",
+"artist": "Sabrina Carpenter",
+"year": 2024,
+"nl": false,
+"tags": []
+},
+{
+"title": "BIRDS OF A FEATHER",
+"artist": "Billie Eilish",
+"year": 2024,
+"nl": false,
+"tags": []
+},
+{
+"title": "Beautiful Things",
+"artist": "Benson Boone",
+"year": 2024,
+"nl": false,
+"tags": []
+},
+{
+"title": "Houdini",
+"artist": "Dua Lipa",
+"year": 2023,
+"nl": false,
+"tags": []
+},
+{
+"title": "Die With A Smile",
+"artist": "Lady Gaga",
+"year": 2024,
+"nl": false,
+"tags": []
+},
+{
+"title": "APT.",
+"artist": "ROSÉ",
+"year": 2024,
+"nl": false,
+"tags": [
+"party"
+]
+},
+{
+"title": "abcdefu",
+"artist": "GAYLE",
+"year": 2021,
+"nl": false,
+"tags": [
+"onehit"
+]
 }
 ]
