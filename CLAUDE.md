@@ -140,6 +140,10 @@ there. The Wexer runs that repo; nothing BotC-specific lives in app/ any more.**
   Storyteller on a phone: 🔑 "I'm the storyteller" + admin code.
 
 ## For the next update (from Jeroen, not built yet)
+- More questions for the Popquiz and Intro raden (Jeroen, 31 Oct 2026). These quizzes are built from songs:
+  the hits list `data-seed/hits.json` (239 songs, `nl` flag for Hollandse hits) + Spotify playlists. Plan:
+  enlarge hits.json a lot (more decades/genres, more Dutch hits), maybe new music sets per decade or themed
+  per look (like the themed pubquiz sets), and possibly a new popquiz question type.
 - Drankrad (bottle wheel): after tapping to spin, the wheel runs off the screen — it must stay fully on screen
   (size it to the available height; check with many bottles and long names).
 - Connection icon on the screen (top bar, next to the clock) showing the bar PC's network status: connected
