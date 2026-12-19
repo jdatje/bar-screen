@@ -617,6 +617,7 @@ body:has(.osk:not([hidden])) .music-results { max-height: 22vh; }
 .hub-card[data-hub="botc"] p { color: #d8c39c; }
 /* Blood on the Clocktower: the page runs in a frame over the whole screen */
 .botc-frame { position: fixed; inset: 0; z-index: 90; background: #000; }
+.stage-frame { z-index: 200; }
 .botc-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 .qwixx-sheet { width: min(900px, 94vw); max-height: 94vh; overflow-y: auto; box-sizing: border-box; }
 .qwixx-body { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 40px); min-width: 0; }

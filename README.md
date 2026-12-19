@@ -61,6 +61,7 @@ Runs on **balenaOS** on the bar's mini PC. Every push to `main` deploys automati
 | `PUBLIC_URL` | optional | e.g. the balena public device URL, so guests can join without the bar wifi |
 | `LAN_URL` | optional | override the detected address in the QR code |
 | `SPOTIFY_DEVICE_NAME` | optional | defaults to `Wexer 2.0` |
+| `STAGE_URL` | optional | a full-screen page that can take over the screen and pause the music (`public/js/stage.js`); off when empty |
 
 ## Spotify limits to know
 

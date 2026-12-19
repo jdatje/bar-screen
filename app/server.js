@@ -386,6 +386,7 @@ const screenState = () => ({
   settings: publicSettings(),
   themes: THEMES,
   botc: botcState(),
+  stageUrl: /^https?:\/\//.test(process.env.STAGE_URL || '') ? process.env.STAGE_URL : null,
   net,
   room: { code: room.code, joinUrl: room.joinUrl, qr: room.qr, adminUrl: room.adminUrl, adminQr: room.adminQr, wifiSsid: room.wifiSsid, wifiQr: room.wifiQr },
   players: playerList(),
