@@ -295,6 +295,17 @@ export async function playTrack(uri, positionMs = 0) {
   return speaker('POST', '/player/play', { uri, position: Math.max(0, Math.round(positionMs)) });
 }
 
+// Wait until the speaker really plays this track (loading a new song can take a few seconds)
+export async function waitPlaying(uri, maxMs = 8000) {
+  const end = Date.now() + maxMs;
+  while (Date.now() < end) {
+    const s = await speaker('GET', '/status').catch(() => null);
+    if (s?.track?.uri === uri && !s.paused && !s.stopped && !s.buffering) return true;
+    await new Promise((r) => setTimeout(r, 150));
+  }
+  return false;
+}
+
 // Remember what was playing before a game, so we can resume it afterwards
 export async function snapshot() {
   const s = await speaker('GET', '/status');
