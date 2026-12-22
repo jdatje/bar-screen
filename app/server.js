@@ -643,6 +643,9 @@ function addManualPlayer(name, forQuiz = false) {
   return { ok: true, id };
 }
 let wrongCodes = []; // times of wrong room codes in the last minute
+// Song fragments for the stage page (public/js/stage.js): what played before, and found tracks
+const stage = { snap: undefined, timer: null, tracks: new Map() };
+
 io.on('connection', (socket) => {
   // look and language for every page, right away (also before joining)
   socket.emit('settings', publicSettings());
@@ -667,6 +670,47 @@ io.on('connection', (socket) => {
     } catch (err) {
       ack?.({ ok: false, error: err.message });
     }
+  });
+
+  // ----- Stage page: short song fragments, then back to what was playing -----
+  socket.on('stage:play', async ({ query, at, ms } = {}, ack) => {
+    if (!isScreen()) return ack?.({ ok: false });
+    try {
+      const q = String(query || '').trim().slice(0, 120);
+      const share = Math.min(0.95, Math.max(0, Number(at) || 0));
+      const length = Math.min(15000, Math.max(300, Number(ms) || 1000));
+      if (!q) throw new Error('query');
+      stage.snap ??= await spotify.snapshot().catch(() => null);
+      let track = stage.tracks.get(q);
+      if (!track) {
+        [track] = await spotify.searchTracks(q, { count: 1 });
+        if (!track) throw new Error('not found');
+        stage.tracks.set(q, track);
+      }
+      clearTimeout(stage.timer);
+      await spotify.playTrack(track.uri, share * (track.durationMs || 0));
+      stage.timer = setTimeout(() => spotify.command('pause').catch(() => {}), length);
+      ack?.({ ok: true, title: track.title, artist: track.artist });
+    } catch (err) {
+      ack?.({ ok: false, error: spotify.isLoggedIn() ? err.message : 'login' });
+    }
+  });
+  socket.on('stage:stop', async (_m, ack) => {
+    if (!isScreen()) return ack?.({ ok: false });
+    clearTimeout(stage.timer);
+    await spotify.command('pause').catch(() => {});
+    ack?.({ ok: true });
+  });
+  // after fragments: put back the playlist and song where it was
+  socket.on('stage:restore', async (_m, ack) => {
+    if (!isScreen()) return ack?.({ ok: false });
+    clearTimeout(stage.timer);
+    const snap = stage.snap;
+    stage.snap = undefined;
+    if (snap === undefined) return ack?.({ ok: true, restored: false });
+    await spotify.restore(snap).catch(() => {});
+    setTimeout(pollSpotify, 500);
+    ack?.({ ok: true, restored: true });
   });
 
   // ----- Music search on the screen: songs (to the queue) and playlists -----
