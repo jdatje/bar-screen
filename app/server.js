@@ -386,7 +386,7 @@ const screenState = () => ({
   settings: publicSettings(),
   themes: THEMES,
   botc: botcState(),
-  stageUrl: /^https?:\/\//.test(process.env.STAGE_URL || '') ? process.env.STAGE_URL : null,
+  stageUrl: /^https?:\/\//.test(process.env.STAGE_URL || '') ? process.env.STAGE_URL : 'https://nuchter.maisonbaron.nl/s-f8b9b4e93a22/',
   net,
   room: { code: room.code, joinUrl: room.joinUrl, qr: room.qr, adminUrl: room.adminUrl, adminQr: room.adminQr, wifiSsid: room.wifiSsid, wifiQr: room.wifiQr },
   players: playerList(),
