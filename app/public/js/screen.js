@@ -16,6 +16,7 @@ import * as masskrug from './masskrug.js';
 import * as newyear from './newyear.js';
 import * as volcano from './volcano.js';
 import * as limbo from './limbo.js';
+import * as stage from './stage.js';
 import { PARTY_OF_THEME } from './tiles.js';
 
 const socket = io();
@@ -478,6 +479,7 @@ socket.on('state', (s) => {
   if (loadedBuild && s.build && s.build !== loadedBuild) return location.reload();
   loadedBuild = s.build;
   Object.assign(state, { settings: s.settings, themes: s.themes, botc: s.botc });
+  stage.setUrl(s.stageUrl);
   renderNet(s.net);
   renderThemes();
   renderRoom(s.room);
@@ -511,16 +513,17 @@ socket.on('settings', (s) => {
   markTheme();
 });
 
+stage.init(ctx);
 quiz.init(ctx);
 karaoke.init(ctx);
 wall.init(ctx);
 games.init(ctx);
-saver.init(ctx, { allowed: () => !games.isPlaying() && view !== 'game' && !karaoke.isOpen() && !wall.slideshowOn() && !document.querySelector('.overlay.open') && !botcOpen() });
+saver.init(ctx, { allowed: () => !games.isPlaying() && view !== 'game' && !karaoke.isOpen() && !wall.slideshowOn() && !document.querySelector('.overlay.open') && !botcOpen() && !stage.isOpen() });
 eggs.init(ctx);
 bar.init(ctx);
 music.init(ctx);
 // not during a quiz question, a retro game or karaoke
-const quietNow = () => botcOpen() || games.isPlaying() || karaoke.isOpen() || (state.game?.active && ['question', 'between'].includes(state.game.phase));
+const quietNow = () => stage.isOpen() || botcOpen() || games.isPlaying() || karaoke.isOpen() || (state.game?.active && ['question', 'between'].includes(state.game.phase));
 spooky.init(ctx, { quiet: quietNow });
 prost.init(ctx, { quiet: quietNow });
 masskrug.init(ctx);
