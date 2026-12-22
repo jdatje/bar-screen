@@ -1,5 +1,5 @@
 # Pinned to a stable release: "latest" is a development build
-FROM ghcr.io/devgianlu/go-librespot:v0.10.5
+FROM ghcr.io/devgianlu/go-librespot:v0.10.8
 
 # The config lives in the image; the /config volume keeps the Spotify login.
 # start.sh copies the config in on every start (so changes in new releases
