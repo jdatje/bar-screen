@@ -644,7 +644,7 @@ function addManualPlayer(name, forQuiz = false) {
 }
 let wrongCodes = []; // times of wrong room codes in the last minute
 // Song fragments for the stage page (public/js/stage.js): what played before, and found tracks
-const stage = { snap: undefined, timer: null, tracks: new Map() };
+const stage = { snap: undefined, timer: null, tracks: new Map(), n: 0 };
 
 io.on('connection', (socket) => {
   // look and language for every page, right away (also before joining)
@@ -688,15 +688,20 @@ io.on('connection', (socket) => {
         stage.tracks.set(q, track);
       }
       clearTimeout(stage.timer);
+      const me = ++stage.n;
       await spotify.playTrack(track.uri, share * (track.durationMs || 0));
+      // start the clock only once the sound is really there
+      const started = await spotify.waitPlaying(track.uri);
+      if (me !== stage.n) return ack?.({ ok: false, error: 'replaced' });
       stage.timer = setTimeout(() => spotify.command('pause').catch(() => {}), length);
-      ack?.({ ok: true, title: track.title, artist: track.artist });
+      ack?.({ ok: started, title: track.title, artist: track.artist, error: started ? undefined : 'did not start' });
     } catch (err) {
       ack?.({ ok: false, error: spotify.isLoggedIn() ? err.message : 'login' });
     }
   });
   socket.on('stage:stop', async (_m, ack) => {
     if (!isScreen()) return ack?.({ ok: false });
+    stage.n++;
     clearTimeout(stage.timer);
     await spotify.command('pause').catch(() => {});
     ack?.({ ok: true });
@@ -704,6 +709,7 @@ io.on('connection', (socket) => {
   // after fragments: put back the playlist and song where it was
   socket.on('stage:restore', async (_m, ack) => {
     if (!isScreen()) return ack?.({ ok: false });
+    stage.n++;
     clearTimeout(stage.timer);
     const snap = stage.snap;
     stage.snap = undefined;
